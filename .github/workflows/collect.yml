@@ -1,0 +1,128 @@
+# 1-minute-resolution collection despite GitHub's scheduling reality: cron
+# here fires every 1–7 hours in practice (GitHub heavily throttles scheduled
+# workflows), so a run that DOES start collects for ~3 hours — one snapshot
+# per minute, committing every 30 minutes — and then dispatches its own
+# successor, which starts within seconds: a relay that keeps collecting
+# around the clock without depending on cron. The schedule is only the
+# watchdog that restarts the relay if a link ever breaks (a runner dying, a
+# failed dispatch); a scheduled run that finds the relay alive just leaves.
+# Finished weeks are gzipped at the start of a run (the trainer reads both
+# .ndjson and .ndjson.gz), keeping the checkout small.
+name: collect
+on:
+  schedule:
+    - cron: '*/15 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write # a run dispatches its successor
+
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 215
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Only one collector at a time
+        id: guard
+        run: |
+          # Any older run still queued or collecting? A relay successor gives its
+          # parent a few minutes to finish its last seconds; a watchdog
+          # (schedule) run leaves at once — the relay is alive, nothing to do.
+          # Two relays must never run side by side: they would double the API
+          # load and the data files.
+          older() {
+            gh run list -R "$GITHUB_REPOSITORY" --workflow=collect.yml --limit 30 \
+              --json databaseId,status \
+              -q "[.[] | select((.status == \"queued\" or .status == \"in_progress\" or .status == \"waiting\" or .status == \"pending\" or .status == \"requested\") and .databaseId < $GITHUB_RUN_ID)] | length"
+          }
+          for attempt in $(seq 1 20); do
+            n=$(older || echo 0)
+            if [ "${n:-0}" = "0" ]; then
+              echo "proceed=yes" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
+              echo "a collector is already running — the relay is alive"
+              echo "proceed=no" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "waiting for the predecessor to finish ($n still active)…"
+            sleep 15
+          done
+          echo "predecessor still running after 5 min — leaving the relay to it"
+          echo "proceed=no" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/checkout@v5
+        if: steps.guard.outputs.proceed == 'yes'
+      - uses: actions/setup-node@v5
+        if: steps.guard.outputs.proceed == 'yes'
+        with:
+          node-version: 24
+
+      - name: Gzip finished weeks
+        if: steps.guard.outputs.proceed == 'yes'
+        run: |
+          git config user.name "collector-bot"
+          git config user.email "actions@github.com"
+          current="snapshots-$(date -u +%G-W%V)"
+          changed=no
+          for f in data/snapshots-*.ndjson; do
+            [ -e "$f" ] || continue
+            case "$(basename "$f")" in "$current"*) continue;; esac
+            gzip -9 "$f"
+            changed=yes
+          done
+          if [ "$changed" = yes ]; then
+            git add -A data
+            git commit -m "gzip finished weeks"
+            git pull --rebase origin ${GITHUB_REF_NAME} && git push
+          fi
+
+      - name: Collect for ~3 h, one snapshot per minute, committing every 30 min
+        if: steps.guard.outputs.proceed == 'yes'
+        env:
+          # Optional richer fields from the official JCDecaux API:
+          # add a repo secret JCDECAUX_API_KEY (free key from developer.jcdecaux.com)
+          JCDECAUX_API_KEY: ${{ secrets.JCDECAUX_API_KEY }}
+          # commit the rolling history window so the deployed app can read it
+          # via raw.githubusercontent.com, no redeploy
+          RECENT_FILE: data/recent.json
+        run: |
+          for i in 1 2 3 4 5 6; do
+            # transient API errors inside a burst must not kill the run
+            node collector/collect.mjs --burst 30 --every 60 || echo "burst $i ended with errors"
+            git add data
+            if ! git diff --cached --quiet; then
+              git commit -m "snapshots $(date -u +%FT%TZ)"
+              # ndjson files union-merge (.gitattributes), so overlapping
+              # collectors rebase cleanly; retry covers plain push races
+              for attempt in 1 2 3; do
+                # -X theirs: overlapping runs both rewrite data/recent.json —
+                # keep our (newer) version; ndjson still union-merges via
+                # .gitattributes, which outranks the strategy option
+                if git pull --rebase -X theirs origin ${GITHUB_REF_NAME} && git push; then
+                  break
+                fi
+                git rebase --abort 2>/dev/null || true
+                sleep 15
+              done
+            fi
+          done
+
+      - name: Hand over to the next run
+        # not after a cancellation (the platform is tearing us down) and not
+        # while another collector is active — that one carries the relay on
+        if: steps.guard.outputs.proceed == 'yes' && !cancelled()
+        run: |
+          active=$(gh run list -R "$GITHUB_REPOSITORY" --workflow=collect.yml --limit 30 \
+            --json databaseId,status \
+            -q "[.[] | select((.status == \"queued\" or .status == \"in_progress\" or .status == \"waiting\" or .status == \"pending\" or .status == \"requested\") and .databaseId != $GITHUB_RUN_ID)] | length" || echo 0)
+          if [ "${active:-0}" != "0" ]; then
+            echo "another collector is active — not dispatching a successor"
+            exit 0
+          fi
+          gh workflow run collect.yml -R "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
+          echo "successor dispatched"

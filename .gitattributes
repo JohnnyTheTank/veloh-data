@@ -1,0 +1,6 @@
+# merge=union: snapshot logs are append-only, so overlapping collector runs
+# union-merge instead of conflicting (the trainer de-duplicates minutes).
+* text=auto
+*.ndjson -text merge=union
+*.gz binary
+*.json text eol=lf
