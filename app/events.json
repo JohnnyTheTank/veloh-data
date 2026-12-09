@@ -1,0 +1,5082 @@
+{
+ "updated": "2026-10-12T10:56:36.803Z",
+ "events": [
+  {
+   "id": "luxembourg-city-film-festival-2026-03-05",
+   "name": "Luxembourg City Film Festival",
+   "venue": "Cercle Cite (Place d'Armes) + city cinemas (Cinematheque",
+   "lat": 49.6109,
+   "lon": 6.1297,
+   "from": "2026-03-05",
+   "to": "2026-03-15",
+   "hours": [
+    13,
+    23
+   ],
+   "radiusM": 600,
+   "scale": "medium",
+   "source": "https://www.luxembourg-city.com/en/what-s-on/event/luxembourg-city-film-festival-fyqgu4"
+  },
+  {
+   "id": "eimaischen-2026-04-06",
+   "name": "Eimaischen",
+   "venue": "Marche-aux-Poissons and surrounding old-town streets",
+   "lat": 49.6114,
+   "lon": 6.133,
+   "from": "2026-04-06",
+   "to": "2026-04-06",
+   "hours": [
+    8,
+    17
+   ],
+   "radiusM": 600,
+   "scale": "medium",
+   "source": "https://www.chronicle.lu/category/things-to-see-do/60510-luxembourgs-197th-emaischen-festival-draws-crowds-features-workshops-in-city-centre"
+  },
+  {
+   "id": "duck-race-2026-04-18",
+   "name": "Duck Race",
+   "venue": "Neimenster courtyard / Rue Munster",
+   "lat": 49.6103,
+   "lon": 6.1365,
+   "from": "2026-04-18",
+   "to": "2026-04-18",
+   "hours": [
+    12,
+    18
+   ],
+   "radiusM": 600,
+   "scale": "medium",
+   "source": "https://www.neimenster.lu/en/events/duck-race-2026/"
+  },
+  {
+   "id": "octave-pilgrimage-2026-04-25",
+   "name": "Octave pilgrimage",
+   "venue": "Cathedrale Notre-Dame",
+   "lat": 49.6098,
+   "lon": 6.1316,
+   "from": "2026-04-25",
+   "to": "2026-05-10",
+   "hours": [
+    7,
+    19
+   ],
+   "radiusM": 600,
+   "scale": "medium",
+   "source": "https://www.justarrived.lu/en/evenements/oktav-maertchen-pelerinage-octave"
+  },
+  {
+   "id": "oktav-maertchen-2026-04-25",
+   "name": "Oktav-Maertchen",
+   "venue": "Place Guillaume II (Knuedler) and Place de la Constitution",
+   "lat": 49.6106,
+   "lon": 6.1309,
+   "from": "2026-04-25",
+   "to": "2026-05-10",
+   "hours": [
+    10,
+    20
+   ],
+   "radiusM": 600,
+   "scale": "medium",
+   "source": "https://www.vdl.lu/en/visiting/leisure-and-recreation/luxembourg-city-markets/maertchen"
+  },
+  {
+   "id": "ing-night-marathon-luxembourg-2026-05-16",
+   "name": "ING Night Marathon Luxembourg",
+   "venue": "Start/finish Luxexpo The Box",
+   "lat": 49.6353,
+   "lon": 6.1717,
+   "from": "2026-05-16",
+   "to": "2026-05-16",
+   "hours": [
+    18,
+    25
+   ],
+   "radiusM": 800,
+   "scale": "major",
+   "source": "https://www.ing-night-marathon.lu/en.html"
+  },
+  {
+   "id": "national-day-eve-festivities-2026-06-22",
+   "name": "National Day Eve festivities",
+   "venue": "City centre (Ville-Haute; Fakelzuch Place du Theatre to Knuedler; fireworks from Pont Adolphe)",
+   "lat": 49.6106,
+   "lon": 6.1309,
+   "from": "2026-06-22",
+   "to": "2026-06-22",
+   "hours": [
+    16,
+    26
+   ],
+   "radiusM": 800,
+   "scale": "major",
+   "source": "https://gouvernement.lu/en/actualites/toutes_actualites/communiques/2026/06-juin/22-fete-nationale-2026-veille.html"
+  },
+  {
+   "id": "city-sounds-2026-06-22",
+   "name": "City Sounds",
+   "venue": "Champ du Glacis",
+   "lat": 49.6169,
+   "lon": 6.1241,
+   "from": "2026-06-22",
+   "to": "2026-06-23",
+   "hours": [
+    16,
+    25
+   ],
+   "radiusM": 800,
+   "scale": "major",
+   "source": "https://www.vdl.lu/en/news/city-sounds-2026-line-announced"
+  },
+  {
+   "id": "national-day-2026-06-23",
+   "name": "National Day",
+   "venue": "City centre (Philharmonie ceremony",
+   "lat": 49.6106,
+   "lon": 6.1309,
+   "from": "2026-06-23",
+   "to": "2026-06-23",
+   "hours": [
+    10,
+    24
+   ],
+   "radiusM": 800,
+   "scale": "major",
+   "source": "https://www.vdl.lu/en/news/national-day-2026"
+  },
+  {
+   "id": "kinnekswiss-loves-2026-07-03",
+   "name": "Kinnekswiss loves...",
+   "venue": "Kinnekswiss meadow",
+   "lat": 49.6152,
+   "lon": 6.1256,
+   "from": "2026-07-03",
+   "to": "2026-07-05",
+   "hours": [
+    17,
+    23
+   ],
+   "radiusM": 600,
+   "scale": "medium",
+   "source": "https://www.chronicle.lu/event/kinnekswiss-loves-2026"
+  },
+  {
+   "id": "luxembourg-pride-street-fest-2026-07-10",
+   "name": "Luxembourg Pride Street Fest",
+   "venue": "Place Guillaume II (City Hall stage) + Place Clairefontaine (DJ stage)",
+   "lat": 49.6106,
+   "lon": 6.1309,
+   "from": "2026-07-10",
+   "to": "2026-07-11",
+   "hours": [
+    16,
+    25
+   ],
+   "radiusM": 600,
+   "scale": "medium",
+   "source": "https://www.luxembourgpride.lu/pride-week-2026"
+  },
+  {
+   "id": "blues-n-jazz-rallye-2026-07-18",
+   "name": "Blues'n'Jazz Rallye",
+   "venue": "Grund",
+   "lat": 49.6113,
+   "lon": 6.1395,
+   "from": "2026-07-18",
+   "to": "2026-07-18",
+   "hours": [
+    16,
+    25
+   ],
+   "radiusM": 800,
+   "scale": "major",
+   "source": "https://www.vdl.lu/en/news/bluesnjazz-rallye-2026"
+  },
+  {
+   "id": "city-open-air-cinema-knuedler-2026-07-23",
+   "name": "City Open Air Cinema @ Knuedler",
+   "venue": "Place Guillaume II (Knuedler)",
+   "lat": 49.6106,
+   "lon": 6.1309,
+   "from": "2026-07-23",
+   "to": "2026-07-28",
+   "hours": [
+    21,
+    24
+   ],
+   "radiusM": 400,
+   "scale": "small",
+   "source": "https://cinematheque.lu/en/programme/city-open-air-cinema-2026"
+  },
+  {
+   "id": "e-lake-festival-2026-08-07",
+   "name": "e-Lake Festival",
+   "venue": "Lac d'Echternach (Centre recreatif)",
+   "lat": 49.7991,
+   "lon": 6.4129,
+   "from": "2026-08-07",
+   "to": "2026-08-09",
+   "hours": [
+    18,
+    27
+   ],
+   "radiusM": 800,
+   "scale": "major",
+   "source": "https://e-lake.lu/"
+  },
+  {
+   "id": "streeta-nimation-2026-08-08",
+   "name": "Streeta nimation",
+   "venue": "Pedestrian zone Ville-Haute (Place d'Armes",
+   "lat": 49.6112,
+   "lon": 6.1295,
+   "from": "2026-08-08",
+   "to": "2026-08-09",
+   "hours": [
+    12,
+    22
+   ],
+   "radiusM": 600,
+   "scale": "medium",
+   "estimated": true,
+   "source": "https://www.luxembourg-city.com/en/street-artnimation"
+  },
+  {
+   "id": "schueberfouer-2026-08-21",
+   "name": "Schueberfouer",
+   "venue": "Champ du Glacis (Fouerplaatz)",
+   "lat": 49.6169,
+   "lon": 6.1241,
+   "from": "2026-08-21",
+   "to": "2026-09-09",
+   "hours": [
+    12,
+    25
+   ],
+   "radiusM": 800,
+   "scale": "major",
+   "source": "https://www.vdl.lu/fr/visiter/loisirs-et-divertissement/fetes-foires-et-evenements/schueberfouer-2026"
+  },
+  {
+   "id": "grande-braderie-2026-09-07",
+   "name": "Grande Braderie",
+   "venue": "Pedestrian zone Ville-Haute (Grand-Rue) + Gare district (Avenue de la Gare)",
+   "lat": 49.6117,
+   "lon": 6.1287,
+   "from": "2026-09-07",
+   "to": "2026-09-07",
+   "hours": [
+    8,
+    19
+   ],
+   "radiusM": 800,
+   "scale": "major",
+   "source": "https://www.luxembourg-city.com/en/what-s-on/event/braderie"
+  },
+  {
+   "id": "echo-Hwb1iw767M0MOmTyrpXf",
+   "name": "City Promenade",
+   "venue": "Place Guillaume II - De Knuedler",
+   "lat": 49.610958,
+   "lon": 6.131671,
+   "from": "2026-10-12",
+   "to": "2026-10-12",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-n9W4nVI0vJKjfG69utw0",
+   "name": "Social Dance with taster class at Tetro",
+   "venue": "Tetro",
+   "lat": 49.61143939999999,
+   "lon": 6.131712299999999,
+   "from": "2026-10-12",
+   "to": "2026-10-12",
+   "hours": [
+    19,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "nightlife-dance",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-E2QxjV39tqiyDdz2UciU",
+   "name": "Concert-surprise – laissez-vous toujours surprendre !",
+   "venue": "Philharmonie Luxembourg",
+   "lat": 49.618602,
+   "lon": 6.142702,
+   "from": "2026-10-12",
+   "to": "2026-10-12",
+   "hours": [
+    19,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts-classic",
+   "venueCat": "theatre",
+   "views": 5,
+   "free": false
+  },
+  {
+   "id": "echo-uhCKxKKl3OEAlu949Imq",
+   "name": "Event",
+   "venue": "Philharmonie Luxembourg",
+   "lat": 49.618602,
+   "lon": 6.142702,
+   "from": "2026-10-13",
+   "to": "2026-10-13",
+   "hours": [
+    12,
+    14
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts-classic",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-HRjl0SsUirofccNSuhdm",
+   "name": "Event",
+   "venue": "Philharmonie Luxembourg",
+   "lat": 49.618602,
+   "lon": 6.142702,
+   "from": "2026-10-13",
+   "to": "2026-10-13",
+   "hours": [
+    17,
+    19
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts-classic",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-ZUMFd6l4KFL55s9gyzaI",
+   "name": "Internet als Ort der Begegnung",
+   "venue": "ErwuesseBildung",
+   "lat": 49.607776,
+   "lon": 6.122905,
+   "from": "2026-10-13",
+   "to": "2026-10-13",
+   "hours": [
+    18,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "conferences",
+   "venueCat": "school",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-ed9WSw0VVk1uNFGSoSTs",
+   "name": "🏃🏽LËTZ RUN FOR EQUALITY🏃🏿‍♂️",
+   "venue": "Tiers-Lieu Bonnevoie",
+   "lat": 49.598646995,
+   "lon": 6.138618116,
+   "from": "2026-10-13",
+   "to": "2026-10-13",
+   "hours": [
+    19,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "sport-other",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-W5XBbErUWbU6U5dC1KpM",
+   "name": "Theatre Open Session",
+   "venue": "55, avenue de la Liberté",
+   "lat": 49.6022598,
+   "lon": 6.132361400000001,
+   "from": "2026-10-13",
+   "to": "2026-10-13",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-6w4gpCukhk7ockTQ1Y60",
+   "name": "Patty is Such a Girly Name",
+   "venue": "Ciné Utopia",
+   "lat": 49.617019,
+   "lon": 6.120959,
+   "from": "2026-10-13",
+   "to": "2026-10-13",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "cinema",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-MNmJKFFMYvie8kDl9GiV",
+   "name": "The Lobster considers",
+   "venue": "Théâtre National du Luxembourg (TNL)",
+   "lat": 49.606129,
+   "lon": 6.104515,
+   "from": "2026-10-13",
+   "to": "2026-10-13",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-theatre",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-vUTeVWbbfaf4WSfSpTy5",
+   "name": "Event",
+   "venue": "Grand Théâtre de la Ville de Luxembourg",
+   "lat": 49.617369,
+   "lon": 6.127164,
+   "from": "2026-10-13",
+   "to": "2026-10-13",
+   "hours": [
+    19,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-theatre",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-GGzeAVFDveidjjMvvXGi",
+   "name": "Event",
+   "venue": "Philharmonie Luxembourg",
+   "lat": 49.618602,
+   "lon": 6.142702,
+   "from": "2026-10-13",
+   "to": "2026-10-13",
+   "hours": [
+    20,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts-classic",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-86nwOnb9ZNjTn22vOhlF",
+   "name": "Robert Ivanov Group ",
+   "venue": "Liquid Bar",
+   "lat": 49.60904350000001,
+   "lon": 6.1357594,
+   "from": "2026-10-13",
+   "to": "2026-10-13",
+   "hours": [
+    20,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-yQ9AYTurverMOqGD0nfe",
+   "name": "City Promenade",
+   "venue": "Place Guillaume II - De Knuedler",
+   "lat": 49.610958,
+   "lon": 6.131671,
+   "from": "2026-10-14",
+   "to": "2026-10-14",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-538CtcOcphqKXzwarZne",
+   "name": "Smartphone-Café",
+   "venue": "ErwuesseBildung",
+   "lat": 49.607776,
+   "lon": 6.122905,
+   "from": "2026-10-14",
+   "to": "2026-10-14",
+   "hours": [
+    14,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "courses",
+   "venueCat": "school",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-g2ZNzxfVG0IAmDf2fI63",
+   "name": "CHICKEN WINGS",
+   "venue": "Brauerei - Big Beer Company",
+   "lat": 49.612662,
+   "lon": 6.142091,
+   "from": "2026-10-14",
+   "to": "2026-10-14",
+   "hours": [
+    17,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "gastronomie-other",
+   "venueCat": "other",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-fDF14nFG8XsS1Y7q8Ns8",
+   "name": "Curatorial Tour - Kaihō (EN)",
+   "venue": "Mudam Luxembourg – Musée d'Art Moderne Grand-Duc Jean",
+   "lat": 49.617095,
+   "lon": 6.140337,
+   "from": "2026-10-14",
+   "to": "2026-10-14",
+   "hours": [
+    18,
+    19
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-art",
+   "venueCat": "museum",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-PWmI2LqlurB9d6TZykRW",
+   "name": "Klimabonus-Roadshow",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-14",
+   "to": "2026-10-14",
+   "hours": [
+    18,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "conferences-architecture",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-N0b7tSrHT9ywMr1OQmtb",
+   "name": "Scente.lu – Medezin & Ëmwelt",
+   "venue": "ErwuesseBildung",
+   "lat": 49.607776,
+   "lon": 6.122905,
+   "from": "2026-10-14",
+   "to": "2026-10-14",
+   "hours": [
+    18,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "science",
+   "venueCat": "school",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-FwuhmByuU33kSY03i77W",
+   "name": "Event",
+   "venue": "Philharmonie Luxembourg",
+   "lat": 49.618602,
+   "lon": 6.142702,
+   "from": "2026-10-14",
+   "to": "2026-10-14",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts-indie",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-D82NnagGOFqroJEUnA8s",
+   "name": "The freedom of Music",
+   "venue": "Philharmonie Luxembourg",
+   "lat": 49.618602,
+   "lon": 6.142702,
+   "from": "2026-10-14",
+   "to": "2026-10-14",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts-classic",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-AAA3PACm2SL8ICTrhDon",
+   "name": "Event",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-14",
+   "to": "2026-10-14",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-theatre",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-xyCPAIuwbYB7oNfF33Sp",
+   "name": "Event",
+   "venue": "Grand Théâtre de la Ville de Luxembourg",
+   "lat": 49.617369,
+   "lon": 6.127164,
+   "from": "2026-10-14",
+   "to": "2026-10-14",
+   "hours": [
+    19,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-theatre",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-HNBq9PgchShuo5beFpcp",
+   "name": "Event",
+   "venue": "Main",
+   "lat": 49.61242439999999,
+   "lon": 6.131346,
+   "from": "2026-10-14",
+   "to": "2026-10-14",
+   "hours": [
+    19,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "nightlife",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-6vSPaYw14OZHfM22D0ve",
+   "name": "Event",
+   "venue": "Main",
+   "lat": 49.61242439999999,
+   "lon": 6.131346,
+   "from": "2026-10-14",
+   "to": "2026-10-14",
+   "hours": [
+    19,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "nightlife",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-Gm7GJi2wkMZ47qeS9H2V",
+   "name": "Standup Comedy Openmic",
+   "venue": "Bar Grand’Place",
+   "lat": 49.610388,
+   "lon": 6.1321721,
+   "from": "2026-10-14",
+   "to": "2026-10-14",
+   "hours": [
+    20,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-comedy",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-oRnTMhQAKh0N40EHI7Nk",
+   "name": "Patty is Such a Girly Name",
+   "venue": "Ciné Utopia",
+   "lat": 49.617019,
+   "lon": 6.120959,
+   "from": "2026-10-14",
+   "to": "2026-10-14",
+   "hours": [
+    21,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "cinema",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-MW1Ft2Iem4wK9uez2fzB",
+   "name": "City Promenade",
+   "venue": "Place Guillaume II - De Knuedler",
+   "lat": 49.610958,
+   "lon": 6.131671,
+   "from": "2026-10-15",
+   "to": "2026-10-15",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-Y2UDxBEsnBOIZRcMkaWj",
+   "name": "Rhythmik-Workshop",
+   "venue": "ErwuesseBildung",
+   "lat": 49.607776,
+   "lon": 6.122905,
+   "from": "2026-10-15",
+   "to": "2026-10-15",
+   "hours": [
+    15,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "sport",
+   "venueCat": "school",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-J34cBa4F5M6Kgq3wG2Qc",
+   "name": " Luxembourg Ladies Tennis Masters 2026 ",
+   "venue": "Centre National Sportif & Culturel COQUE",
+   "lat": 49.623762,
+   "lon": 6.15394,
+   "from": "2026-10-15",
+   "to": "2026-10-15",
+   "hours": [
+    18,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "sport",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-B5YOC3uc2WuyS6xs1LxY",
+   "name": "Everything As It Should Be (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-15",
+   "to": "2026-10-15",
+   "hours": [
+    18,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-Q5CVInAHjRBStsAahxpJ",
+   "name": "Theatre Open Session",
+   "venue": "55, avenue de la Liberté",
+   "lat": 49.6022598,
+   "lon": 6.132361400000001,
+   "from": "2026-10-15",
+   "to": "2026-10-15",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-UFCFl2KtFyPeTzsSuQ2Z",
+   "name": "Anatomy of Ordinary Crimes & debate on online violence",
+   "venue": "neimënster - Centre Culturel de Rencontre Abbaye de Neumünst",
+   "lat": 49.610139,
+   "lon": 6.135987,
+   "from": "2026-10-15",
+   "to": "2026-10-15",
+   "hours": [
+    19,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-dsTI3jkYB17r3K4voKda",
+   "name": "Event",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-15",
+   "to": "2026-10-15",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-theatre",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-0HCT9FzEglK0fhPZ4bZI",
+   "name": "Event",
+   "venue": "Philharmonie Luxembourg",
+   "lat": 49.618602,
+   "lon": 6.142702,
+   "from": "2026-10-15",
+   "to": "2026-10-15",
+   "hours": [
+    19,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts-classic",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-Xnp6OziXkEeTsQHwlKTm",
+   "name": "Event",
+   "venue": "Grand Théâtre de la Ville de Luxembourg",
+   "lat": 49.617369,
+   "lon": 6.127164,
+   "from": "2026-10-15",
+   "to": "2026-10-15",
+   "hours": [
+    19,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-opera",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-6gbMeF8ogQfXThL40j3P",
+   "name": "Ophélie Hocquard ",
+   "venue": "Carlitos Comedy Club",
+   "lat": 49.6014606,
+   "lon": 6.1343878,
+   "from": "2026-10-15",
+   "to": "2026-10-15",
+   "hours": [
+    20,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-comedy",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-KgjI3yaAievt7qElP3d8",
+   "name": "Mark Uncle Band",
+   "venue": "Liquid Bar",
+   "lat": 49.60904350000001,
+   "lon": 6.1357594,
+   "from": "2026-10-15",
+   "to": "2026-10-15",
+   "hours": [
+    20,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-kK8h4GkmFyfZaxPANVki",
+   "name": "Honey Bunny (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-15",
+   "to": "2026-10-15",
+   "hours": [
+    20,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-tfAmoF9TrHMoG2GhCyJc",
+   "name": "Comedy Open Mic",
+   "venue": "Updown Bar ",
+   "lat": 49.608285,
+   "lon": 6.1349,
+   "from": "2026-10-15",
+   "to": "2026-10-15",
+   "hours": [
+    21,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-comedy",
+   "venueCat": "bar",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-rQjSSmVXDXb8TNcgjrid",
+   "name": "Open Day: New Hybrid Exhibition by the ZLS",
+   "venue": "Ministère de la Culture - Grand-Duché de Luxembourg",
+   "lat": 49.608802,
+   "lon": 6.131675,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    9,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions",
+   "venueCat": "other",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-SsSIhCa7x6fRhzpRs6YL",
+   "name": "Knitting coffee at the Museum ",
+   "venue": "Musée Draï Eechelen",
+   "lat": 49.6165171,
+   "lon": 6.139485199999999,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    10,
+    13
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-art",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-TY1dNH914cMjIH9i63p1",
+   "name": "At the Heart of the State: Discover emblematic institutional",
+   "venue": "Ministère des Affaires étrangères et européennes, de la Défe",
+   "lat": 49.6121912,
+   "lon": 6.132994600000001,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    10,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-art",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-M8cB69MvxsDethrjZ6kK",
+   "name": "At the Heart of the State: Discover emblematic institutional",
+   "venue": "Ministère de la Culture",
+   "lat": 49.6084961,
+   "lon": 6.1317898,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    10,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-art",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-HVH9uIpd1p6PqcUlBSu0",
+   "name": "At the Heart of the State: Discover emblematic institutional",
+   "venue": "Ministère d'Etat",
+   "lat": 49.6095902,
+   "lon": 6.132068800000001,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    10,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-art",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-xU3M6d5wUuWCq5TKNCbV",
+   "name": "Banannefabrik: from warehouse to creation, a living heritage",
+   "venue": "Banannefabrik ",
+   "lat": 49.59825430000001,
+   "lon": 6.135766599999999,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    10,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-dance",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-JDNpUu05JpRLPXmFTPe2",
+   "name": "JOURNEES EUROPEENNES DU PATRIMOINE",
+   "venue": "TROIS C-L | Maison pour la danse",
+   "lat": 49.598244,
+   "lon": 6.135757,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    12,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-dance",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-eQabJfom3pYKmS8sHTYr",
+   "name": "City Promenade",
+   "venue": "Place Guillaume II - De Knuedler",
+   "lat": 49.610958,
+   "lon": 6.131671,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-TXA3u3D7DFWqtgDDMPF2",
+   "name": "Hanbok Workshop",
+   "venue": "Cercle  Cité",
+   "lat": 49.6113131,
+   "lon": 6.1302011,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    14,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-design-crafts",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-MrZ14FVyQs2QI41zYxqo",
+   "name": "UNESCO Promenade - Free guided tour",
+   "venue": "Place Guillaume II",
+   "lat": 49.6106802,
+   "lon": 6.1311262,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    14,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-0UM4FJsRqZPMmnuWpQtz",
+   "name": "Bock Casemates - Guided Tour",
+   "venue": "Casemates du Bock",
+   "lat": 49.611981,
+   "lon": 6.1384523,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    16,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "nature",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-tlkXv4vUOjwJVFMD0Jb3",
+   "name": "Local Citizens Panel",
+   "venue": "Luxembourg-Kirchberg « Europa Expérience »  Bâtiment Konrad ",
+   "lat": 49.6210707,
+   "lon": 6.1483338,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    16,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "conferences",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-KKWiliQHQZGxAv1cCWfU",
+   "name": "Banannefabrik: Heritage in Motion",
+   "venue": "Banannefabrik",
+   "lat": 49.598244,
+   "lon": 6.135757,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    16,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-m41IRXNLeYDkGB5z8Tf1",
+   "name": " Luxembourg Ladies Tennis Masters 2026 ",
+   "venue": "Centre National Sportif & Culturel COQUE",
+   "lat": 49.623762,
+   "lon": 6.15394,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    18,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "sport",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-4WTpGMlpY9ADssfC5enX",
+   "name": "Dua (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    18,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-UteTm8O4KUQrcDhVvnB6",
+   "name": "Event",
+   "venue": "Grand Théâtre de la Ville de Luxembourg",
+   "lat": 49.617369,
+   "lon": 6.127164,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    19,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-theatre",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-A9SXCs8msZhk5zcUY2kj",
+   "name": "Jazz Break Party",
+   "venue": "Bar Grand’Place",
+   "lat": 49.610388,
+   "lon": 6.1321721,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    19,
+    24
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "sport-dance",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-DF0hcYDKnFmkGsudfBHM",
+   "name": "Unseasoned Chicken Breast",
+   "venue": "Le Croque Bedaine",
+   "lat": 49.62451,
+   "lon": 6.12206,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    20,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-comedy",
+   "venueCat": "restaurant",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-PnjuxKou5OS6eOLMrs1i",
+   "name": "A Safe Place (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-16",
+   "to": "2026-10-16",
+   "hours": [
+    20,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-6y4ou910HDEmfHjJqnPz",
+   "name": "Banannefabrik: Heritage in Motion",
+   "venue": "Banannefabrik",
+   "lat": 49.598244,
+   "lon": 6.135757,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    9,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-X3DoMMPYNEkumEhMso1g",
+   "name": "Hanbok Workshop",
+   "venue": "Cercle  Cité",
+   "lat": 49.6113131,
+   "lon": 6.1302011,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    10,
+    13
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-design-crafts",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-2fUH6CgNLFXsh3WahVXN",
+   "name": "European Heritage Days: New Hybrid Exhibition by the ZLS",
+   "venue": "Ministère de la Culture - Grand-Duché de Luxembourg",
+   "lat": 49.608802,
+   "lon": 6.131675,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    10,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions",
+   "venueCat": "other",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-hnbrEnMz5SEjjOKLePrA",
+   "name": "At the Heart of the State: Discover emblematic institutional",
+   "venue": "Chambre des Députés et Palais grand-ducal ",
+   "lat": 49.61059969999999,
+   "lon": 6.1331276,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    10,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-art",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-A38nQOXrrUwlWY4NM1nT",
+   "name": "Banannefabrik: from warehouse to creation, a living heritage",
+   "venue": "Banannefabrik ",
+   "lat": 49.59825430000001,
+   "lon": 6.135766599999999,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    10,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-dance",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-Ooq2ecxW86VznvXnhwGh",
+   "name": "Tuffi - Pro Atelier (6-10) ",
+   "venue": "Cercle Cité - Salle 503",
+   "lat": 49.6114687,
+   "lon": 6.1301651,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    10,
+    12
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-literature",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-4A1lK7IWpEwrPM2Tg8vJ",
+   "name": "Organ recital",
+   "venue": "Cathédrale Notre-Dame",
+   "lat": 49.6099739,
+   "lon": 6.1288328,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    11,
+    12
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts",
+   "venueCat": "memorial",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-qNgw3ldxdBn1qmAhWJSg",
+   "name": "City Promenade",
+   "venue": "Place Guillaume II - De Knuedler",
+   "lat": 49.610958,
+   "lon": 6.131671,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    11,
+    13
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-ZwCp8fDBEadW5vNXRjcx",
+   "name": "Sushi Class",
+   "venue": "Aka Cité",
+   "lat": 49.61166189999999,
+   "lon": 6.130113700000001,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    11,
+    13
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "gastronomie",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-YZTf5hoVMrzhdcucJJ0W",
+   "name": "Bock Casemates - Guided Tour",
+   "venue": "Casemates du Bock",
+   "lat": 49.611981,
+   "lon": 6.1384523,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    11,
+    13
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "nature",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-d9CNCj6TERdgHF4I2y43",
+   "name": "JOURNEES EUROPEENNES DU PATRIMOINE",
+   "venue": "TROIS C-L | Maison pour la danse",
+   "lat": 49.598244,
+   "lon": 6.135757,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    12,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-dance",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-sMNhLQFZM1w6dlecWTB1",
+   "name": "City Promenade",
+   "venue": "Place Guillaume II - De Knuedler",
+   "lat": 49.610958,
+   "lon": 6.131671,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    13,
+    15
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-9WvegIzDkjUPrAQeYVnB",
+   "name": "Eiko Otake: A Body in Fukushima",
+   "venue": "Mudam Luxembourg – Musée d'Art Moderne Grand-Duc Jean",
+   "lat": 49.617095,
+   "lon": 6.140337,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    14,
+    15
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-art",
+   "venueCat": "museum",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-Xy9gw5DR048f0qzFIYtn",
+   "name": "La chasse aux trésors perdus",
+   "venue": "luca – Luxembourg Center for Architecture ",
+   "lat": 49.61348568998791,
+   "lon": 6.144871252600094,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-design",
+   "venueCat": "fair",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-UaKAapC05n3FDTYIIJob",
+   "name": "City Promenade",
+   "venue": "Place Guillaume II - De Knuedler",
+   "lat": 49.610958,
+   "lon": 6.131671,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-MZ1goDbS6qNYodiD6yCS",
+   "name": "Storytelling workshop",
+   "venue": "55, avenue de la Liberté",
+   "lat": 49.6022598,
+   "lon": 6.132361400000001,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    14,
+    18
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-5EWn2QPNMt7SfKO1mN1m",
+   "name": "AAPL - Open House",
+   "venue": "Locaux de l'AAPL",
+   "lat": 49.6053856,
+   "lon": 6.139383599999999,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    14,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-design",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-4N6PDXpZIpZQq6hHUDgq",
+   "name": "Bock Casemates - Guided Tour",
+   "venue": "Casemates du Bock",
+   "lat": 49.611981,
+   "lon": 6.1384523,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "nature",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-cZPuNdkjkEIdFCGvKHkY",
+   "name": "UNESCO Promenade - Free guided tour",
+   "venue": "Place Guillaume II",
+   "lat": 49.6106802,
+   "lon": 6.1311262,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    14,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-Ts1PktCoD4uXA2cwFT6l",
+   "name": " Guided tours of the \"SHAPES - Beyond Geometry\" exhibition ",
+   "venue": "Cercle  Cité",
+   "lat": 49.6113131,
+   "lon": 6.1302011,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    15,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-Vq6sW49HWEA8RfRHv75J",
+   "name": "Kids Show",
+   "venue": "neimënster - Centre Culturel de Rencontre Abbaye de Neumünst",
+   "lat": 49.610139,
+   "lon": 6.135987,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    15,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-Ni4ncHjyCpb2oRslxDbf",
+   "name": "The Hunt for Lost Treasures",
+   "venue": "Quartier de Clausen",
+   "lat": 49.6134207,
+   "lon": 6.1448744,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    15,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "other",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-8951dtaVi8PelotmrRs8",
+   "name": "Dyeing silk | SOLD OUT",
+   "venue": "Casino Luxembourg - Forum d'art contemporain",
+   "lat": 49.609787,
+   "lon": 6.12714,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    15,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "courses",
+   "venueCat": "museum",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-PstQykyZvwJ2lAbumXPz",
+   "name": "Kids Skate Jam",
+   "venue": "Schluechthaus",
+   "lat": 49.60094781333426,
+   "lon": 6.117339457671003,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    15,
+    18
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "sport",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-hSpxCBMkVgzxxbfLUaIX",
+   "name": " Luxembourg Ladies Tennis Masters 2026 ",
+   "venue": "Centre National Sportif & Culturel COQUE",
+   "lat": 49.623762,
+   "lon": 6.15394,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    15,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "sport",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-pQbh7uTthr7ri5llhv4F",
+   "name": "Die Wilden Hühner (Afternoon Adventures)",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    16,
+    18
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-DwtpV89DGwW1LMkNoCor",
+   "name": "La chasse aux trésors perdus",
+   "venue": "luca – Luxembourg Center for Architecture ",
+   "lat": 49.61348568998791,
+   "lon": 6.144871252600094,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    16,
+    18
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-design",
+   "venueCat": "fair",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-gMDD6xJs69DRKIHBqNWh",
+   "name": "Short Fiction Films Marathon (North) (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    16,
+    19
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-DV2NFJFaiCnwEKoN7wDm",
+   "name": "Music for Toddlers 101",
+   "venue": "Cloche d'Or Shopping Center",
+   "lat": 49.5856546,
+   "lon": 6.1189142,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    17,
+    18
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene",
+   "venueCat": "other",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-X2atP6XLCvZwHOSDz7HZ",
+   "name": "Letter to an Unknown Woman (Max Ophüls)",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    18,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-kmcfj4z9LjG2GvpngFWs",
+   "name": "Mayflies (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-zIWD7r93J5W9937VfAKw",
+   "name": "Event",
+   "venue": "Philharmonie Luxembourg",
+   "lat": 49.618602,
+   "lon": 6.142702,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts-classic",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-miN9yjTWdVGNvqftB35j",
+   "name": "Event",
+   "venue": "Philharmonie Luxembourg",
+   "lat": 49.618602,
+   "lon": 6.142702,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts-alternative",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-bUcelOeNai72npioCBEN",
+   "name": "Sein oder Nichtsein",
+   "venue": "TNL Atelier",
+   "lat": 49.606735,
+   "lon": 6.106988,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-theatre",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-L2iP3P7iDpGnciuaiK1V",
+   "name": "Event",
+   "venue": "Grand Théâtre de la Ville de Luxembourg",
+   "lat": 49.617369,
+   "lon": 6.127164,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    19,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-theatre",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-wJTl7JUtuBXFSpXLLkZZ",
+   "name": "LE PORTEUR D'HISTOIRE",
+   "venue": "Théâtre Le  10",
+   "lat": 49.6230234,
+   "lon": 6.184419399999999,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    20,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-gpPIirAvp5JJFqH1Moon",
+   "name": "Rear Window (Trough the Lens)",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    20,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-5mm3jNZNL9M0pex249R1",
+   "name": "Everything That’s Wrong With You (CinEast Festival 2026)",
+   "venue": "Cercle Cité",
+   "lat": 49.61166189999999,
+   "lon": 6.130113700000001,
+   "from": "2026-10-17",
+   "to": "2026-10-17",
+   "hours": [
+    20,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-2N7hhTRsdXrQaWcgQQdZ",
+   "name": "That was my time, now what? ",
+   "venue": "Rainbow Center - Zentrum fir queer Kultur",
+   "lat": 49.60938669999999,
+   "lon": 6.1334178,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    10,
+    13
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-D7e4tMf6oFCk2ixUHiAh",
+   "name": "Second Chance",
+   "venue": "Schluechthaus",
+   "lat": 49.60094781333426,
+   "lon": 6.117339457671003,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    10,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-design-fashion",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-VaVMtLvqCByPNZlGofyR",
+   "name": "CONCERT ACTART : TIME TRAVELLING FLUTE",
+   "venue": "Conservatoire de la Ville de Luxembourg",
+   "lat": 49.602292,
+   "lon": 6.10683,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    10,
+    12
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts",
+   "venueCat": "theatre",
+   "views": 13,
+   "free": true
+  },
+  {
+   "id": "echo-iROOHk6mTws1VN5k8yt4",
+   "name": "Wladigeroff Brothers feat. Stoil Ivanov",
+   "venue": "neimënster - Centre Culturel de Rencontre Abbaye de Neumünst",
+   "lat": 49.610139,
+   "lon": 6.135987,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    11,
+    12
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-N6Q6yv85bwIg5EvStCt8",
+   "name": "Hôtel de la Loge",
+   "venue": "Hôtel de la Loge",
+   "lat": 49.6108062,
+   "lon": 6.1341035,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    11,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-gUUd9XBpH1xllRrvZwfw",
+   "name": "Bock Casemates - Guided Tour",
+   "venue": "Casemates du Bock",
+   "lat": 49.611981,
+   "lon": 6.1384523,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    11,
+    13
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "nature",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-I66B4Wsti5HHV24H7tP0",
+   "name": "Fête d’inauguration de l’INECC Luxembourg",
+   "venue": "INECC - Bonnevoie ",
+   "lat": 49.60288,
+   "lon": 6.1394411,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    12,
+    18
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-6nocZP3wWDIkI5nKsI87",
+   "name": "AAPL - Open House",
+   "venue": "Locaux de l'AAPL",
+   "lat": 49.6053856,
+   "lon": 6.139383599999999,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    13,
+    18
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-design",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-IWiYHovrQppdmlv4SVHK",
+   "name": "City Promenade",
+   "venue": "Place Guillaume II - De Knuedler",
+   "lat": 49.610958,
+   "lon": 6.131671,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-oXbYasPq71SbSzR3OyA8",
+   "name": " Luxembourg Ladies Tennis Masters 2026 ",
+   "venue": "Centre National Sportif & Culturel COQUE",
+   "lat": 49.623762,
+   "lon": 6.15394,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    14,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "sport",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-xcEJXsdkcJMHO5nYgbk9",
+   "name": "Bock Casemates - Guided Tour",
+   "venue": "Casemates du Bock",
+   "lat": 49.611981,
+   "lon": 6.1384523,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "nature",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-pjR1MeSOSPcc9P1QStdB",
+   "name": "“Luxembourg, Old Quarters and Fortifications, World Heritage",
+   "venue": "Place Guillaume II",
+   "lat": 49.6106802,
+   "lon": 6.1311262,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-DPUS5JlqsXMJZIBkplEG",
+   "name": "La Magie Karel Zeman (Cinema Paradiso meets CinEast Festival",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    15,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-qXqY9yzGpWzgVQAHC1Ct",
+   "name": "Heritage and Migration: A Relationship Reinvented Every Day",
+   "venue": "Balade patrimoine et migrations",
+   "lat": 49.6070082,
+   "lon": 6.1277924,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    15,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-VE53UcCLPlEZx6Qpv8aN",
+   "name": "Cours de danse Boogie Rock ",
+   "venue": "Brauerei - Big Beer Company",
+   "lat": 49.612662,
+   "lon": 6.142091,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    15,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "sport-dance",
+   "venueCat": "other",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-Pn9in4O8ewcaub3LbZ54",
+   "name": "FAMU for Kids : One + One = Us (Cinema Paradiso meets CinEas",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    16,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-rAd99cQjOwCGkNQ55RyR",
+   "name": "Short Animated Films Marathon (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    17,
+    19
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-dDmdRygCrvFZfhvR2MfM",
+   "name": "AMÈRES CONDOLÉANCES",
+   "venue": "Théâtre Le  10",
+   "lat": 49.6230234,
+   "lon": 6.184419399999999,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    17,
+    19
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-MNrnMPQ4P2sczVp7HLOa",
+   "name": "Event",
+   "venue": "Grand Théâtre de la Ville de Luxembourg",
+   "lat": 49.617369,
+   "lon": 6.127164,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    17,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-opera",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-YerRAmHz2DcIodjPEZcU",
+   "name": "Le Testament du docteur Cordelier (Dr. Jekyll & Mr. Hyde)",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    17,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-74CD5Nl3dIlTS2xSBclq",
+   "name": "Hirnyk (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    18,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-H0qvSw9HzPnAhA8fv78l",
+   "name": "Cinédebate & Outdoor Event “Second Wind”",
+   "venue": "neimënster - Centre Culturel de Rencontre Abbaye de Neumünst",
+   "lat": 49.610139,
+   "lon": 6.135987,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    19,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-Ywx0GLxzcXdz3HXoZHcU",
+   "name": "Kinds of Kindness (Efthimis Filippou)",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    19,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-zytoz5qxzOvbxY9igL1p",
+   "name": " Small Things (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-18",
+   "to": "2026-10-18",
+   "hours": [
+    20,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-1IQw0BgU3NUdHqzYUrrX",
+   "name": "Guided tour of the exhibition",
+   "venue": "Bibliothèque nationale du Luxembourg",
+   "lat": 49.6288111,
+   "lon": 6.1649861,
+   "from": "2026-10-19",
+   "to": "2026-10-19",
+   "hours": [
+    12,
+    13
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-6mQ1XBrLg5zVSMdYHfKR",
+   "name": "City Promenade",
+   "venue": "Place Guillaume II - De Knuedler",
+   "lat": 49.610958,
+   "lon": 6.131671,
+   "from": "2026-10-19",
+   "to": "2026-10-19",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-nLZxZ1VeA3PpCXhhzq1K",
+   "name": "Guided tour of the exhibition",
+   "venue": "Bibliothèque nationale du Luxembourg",
+   "lat": 49.6288111,
+   "lon": 6.1649861,
+   "from": "2026-10-19",
+   "to": "2026-10-19",
+   "hours": [
+    18,
+    19
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-qCqWwx1ppdXi6Xc8r04H",
+   "name": "Only Beautiful Things to Look At (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-19",
+   "to": "2026-10-19",
+   "hours": [
+    18,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-tEcED8061uLi1SXiG3t4",
+   "name": "L'armée des ombres. Introduction à un classique sur la Résis",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-19",
+   "to": "2026-10-19",
+   "hours": [
+    18,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-H5L4c2LqcKuKG83qHWgO",
+   "name": "Introduction à un classique sur la Résistance + L'Armée des ",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-19",
+   "to": "2026-10-19",
+   "hours": [
+    18,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-4YPFjflg4DZ5vJIROjqm",
+   "name": "Women's Event: Where Do I Belong? (film & debate)",
+   "venue": "neimënster - Centre Culturel de Rencontre Abbaye de Neumünst",
+   "lat": 49.610139,
+   "lon": 6.135987,
+   "from": "2026-10-19",
+   "to": "2026-10-19",
+   "hours": [
+    19,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-IZTo3RwpMCWITyTyMb8s",
+   "name": "Social Dance with taster class at Come à la Maison",
+   "venue": "Come à la Maison",
+   "lat": 49.601715,
+   "lon": 6.119908,
+   "from": "2026-10-19",
+   "to": "2026-10-19",
+   "hours": [
+    19,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "nightlife-dance",
+   "venueCat": "restaurant",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-j07f40Zmxggci3B25bOR",
+   "name": "Shame And Money (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-19",
+   "to": "2026-10-19",
+   "hours": [
+    20,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-DbD8L4UJ4OCInLf4XIUQ",
+   "name": "Kleines 1x1 der digitalen Welt",
+   "venue": "ErwuesseBildung",
+   "lat": 49.607776,
+   "lon": 6.122905,
+   "from": "2026-10-20",
+   "to": "2026-10-20",
+   "hours": [
+    10,
+    12
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "courses",
+   "venueCat": "school",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-AaRU95soVH3225DOTyu2",
+   "name": "Skills in the AI Era",
+   "venue": " Forum Geesseknäppchen",
+   "lat": 49.6005117,
+   "lon": 6.1136285,
+   "from": "2026-10-20",
+   "to": "2026-10-20",
+   "hours": [
+    14,
+    19
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "science-innovation",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-TWdM9CmhMqSRu3fdAEW3",
+   "name": "Das politische Denken in der islamischen Welt | Teil 1",
+   "venue": "ErwuesseBildung",
+   "lat": 49.607776,
+   "lon": 6.122905,
+   "from": "2026-10-20",
+   "to": "2026-10-20",
+   "hours": [
+    18,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "conferences",
+   "venueCat": "school",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-YxfqS1O180qWiktpYU28",
+   "name": "Ashes and Diamonds (Great Restorations)",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-20",
+   "to": "2026-10-20",
+   "hours": [
+    18,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-rzS235GdDO23JR2FJXLe",
+   "name": "Mardis Littéraires - Nadège Sanou",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-20",
+   "to": "2026-10-20",
+   "hours": [
+    18,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-literature",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-qOiTB8rBavboFo4g7vD9",
+   "name": "🏃🏽LËTZ RUN FOR EQUALITY🏃🏿‍♂️",
+   "venue": "Tiers-Lieu Bonnevoie",
+   "lat": 49.598646995,
+   "lon": 6.138618116,
+   "from": "2026-10-20",
+   "to": "2026-10-20",
+   "hours": [
+    19,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "sport-other",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-IBfxl0U8GdaJXIO4Xv6i",
+   "name": "Theatre Open Session",
+   "venue": "55, avenue de la Liberté",
+   "lat": 49.6022598,
+   "lon": 6.132361400000001,
+   "from": "2026-10-20",
+   "to": "2026-10-20",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-MTZ3u69nBm6j07m5HYN7",
+   "name": "Feels Like Home & discussion",
+   "venue": "neimënster - Centre Culturel de Rencontre Abbaye de Neumünst",
+   "lat": 49.610139,
+   "lon": 6.135987,
+   "from": "2026-10-20",
+   "to": "2026-10-20",
+   "hours": [
+    19,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-NkgQ3AMTonrNvodD4300",
+   "name": "Seven Methods of Killing Kylie Jenner",
+   "venue": "Théâtre du Centaure",
+   "lat": 49.611955,
+   "lon": 6.131995,
+   "from": "2026-10-20",
+   "to": "2026-10-20",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-08K5wKWOqsKaxcW8QftU",
+   "name": "Event",
+   "venue": "Philharmonie Luxembourg",
+   "lat": 49.618602,
+   "lon": 6.142702,
+   "from": "2026-10-20",
+   "to": "2026-10-20",
+   "hours": [
+    19,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts-blues",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-yfaHpOFukm0dd5sE3We3",
+   "name": "Pit Dahm Group",
+   "venue": "Liquid Bar",
+   "lat": 49.60904350000001,
+   "lon": 6.1357594,
+   "from": "2026-10-20",
+   "to": "2026-10-20",
+   "hours": [
+    20,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-GvbuTdUnjFyR2Za8LKJn",
+   "name": "The Conductor [feat. Pepol & the People] (CinEast Festival 2",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-20",
+   "to": "2026-10-20",
+   "hours": [
+    20,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-iQYr61XWpWcVxtQr22Gi",
+   "name": "Internetführerschein",
+   "venue": "ErwuesseBildung",
+   "lat": 49.607776,
+   "lon": 6.122905,
+   "from": "2026-10-21",
+   "to": "2026-10-21",
+   "hours": [
+    10,
+    12
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "courses",
+   "venueCat": "school",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-ERNF1waDUh2bfQD1IrdJ",
+   "name": "Start ins Internet",
+   "venue": "ErwuesseBildung",
+   "lat": 49.607776,
+   "lon": 6.122905,
+   "from": "2026-10-21",
+   "to": "2026-10-21",
+   "hours": [
+    10,
+    12
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "courses",
+   "venueCat": "school",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-VR6ycBVLjfusgZnhVLMN",
+   "name": "Event",
+   "venue": "Philharmonie Luxembourg",
+   "lat": 49.618602,
+   "lon": 6.142702,
+   "from": "2026-10-21",
+   "to": "2026-10-21",
+   "hours": [
+    12,
+    13
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts-other",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-wvkNlyTKKu6JmHpML7IY",
+   "name": "City Promenade",
+   "venue": "Place Guillaume II - De Knuedler",
+   "lat": 49.610958,
+   "lon": 6.131671,
+   "from": "2026-10-21",
+   "to": "2026-10-21",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-CllARgnIDAcxMsvb0W0i",
+   "name": "CHICKEN WINGS",
+   "venue": "Brauerei - Big Beer Company",
+   "lat": 49.612662,
+   "lon": 6.142091,
+   "from": "2026-10-21",
+   "to": "2026-10-21",
+   "hours": [
+    17,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "gastronomie-other",
+   "venueCat": "other",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-UvXcSROibr6p59MQMIeM",
+   "name": "Kirchberg Arboretum - Autumn colors, acorns and beechnuts",
+   "venue": "[object Object]",
+   "lat": 49.6293407,
+   "lon": 6.1609134,
+   "from": "2026-10-21",
+   "to": "2026-10-21",
+   "hours": [
+    18,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "nature",
+   "venueCat": "nature",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-pWeJ7CoZHrTXKRLvltxI",
+   "name": "Hunger Strike Breakfast (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-21",
+   "to": "2026-10-21",
+   "hours": [
+    18,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-FRuRJrWQiP9Kf31hLFKd",
+   "name": "TABU THEMA – Diagnose: Systemfehler",
+   "venue": "ErwuesseBildung",
+   "lat": 49.607776,
+   "lon": 6.122905,
+   "from": "2026-10-21",
+   "to": "2026-10-21",
+   "hours": [
+    18,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "health",
+   "venueCat": "school",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-Q28vwF2pjfvl9KLFeDuy",
+   "name": " Dr. Jekyll and Mr. Hyde (1931)",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-21",
+   "to": "2026-10-21",
+   "hours": [
+    18,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-ZTlEVoGvDaxq4Gdgv12L",
+   "name": "Un crime presque parfait",
+   "venue": "Institut Pierre Werner",
+   "lat": 49.610139,
+   "lon": 6.135987,
+   "from": "2026-10-21",
+   "to": "2026-10-21",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-literature",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-HnQYb8wM6lzfD7SuFLhS",
+   "name": "Event",
+   "venue": "Philharmonie Luxembourg",
+   "lat": 49.618602,
+   "lon": 6.142702,
+   "from": "2026-10-21",
+   "to": "2026-10-21",
+   "hours": [
+    19,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts-classic",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-5AQEnTPoxXoW8bqhlT57",
+   "name": "Event",
+   "venue": "Grand Théâtre de la Ville de Luxembourg",
+   "lat": 49.617369,
+   "lon": 6.127164,
+   "from": "2026-10-21",
+   "to": "2026-10-21",
+   "hours": [
+    19,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-opera",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-gboGyj4wp4nIOWOP7mdz",
+   "name": "Not Made for Politics & debate on Belarus with Sviatlana Tsi",
+   "venue": "neimënster - Centre Culturel de Rencontre Abbaye de Neumünst",
+   "lat": 49.610139,
+   "lon": 6.135987,
+   "from": "2026-10-21",
+   "to": "2026-10-21",
+   "hours": [
+    19,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-rbm8QZSEQT1solcGlZa7",
+   "name": "Standup Comedy Openmic",
+   "venue": "Bar Grand’Place",
+   "lat": 49.610388,
+   "lon": 6.1321721,
+   "from": "2026-10-21",
+   "to": "2026-10-21",
+   "hours": [
+    20,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-comedy",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-1RyuiPTRV5mlO2KwxTib",
+   "name": "Luxembourg Comedy Showcase in English - George Egg (UK)",
+   "venue": "Caribou Karaoke",
+   "lat": 49.6129308,
+   "lon": 6.1292805,
+   "from": "2026-10-21",
+   "to": "2026-10-21",
+   "hours": [
+    20,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-comedy",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-jFRkTYzPO2MPUonm1vqw",
+   "name": "If Pigeons Turned to Gold (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-21",
+   "to": "2026-10-21",
+   "hours": [
+    20,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-CMWOXhOMPqaGgbV972nq",
+   "name": "Rosebush Pruning (Efthimis Filippou)",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-21",
+   "to": "2026-10-21",
+   "hours": [
+    20,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-rXaNmflw9naPfuqbgcse",
+   "name": "Start ins Internet",
+   "venue": "ErwuesseBildung",
+   "lat": 49.607776,
+   "lon": 6.122905,
+   "from": "2026-10-22",
+   "to": "2026-10-22",
+   "hours": [
+    10,
+    12
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "courses",
+   "venueCat": "school",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-7LuL8CEjlFoM2HPfMDVT",
+   "name": "Internetführerschein",
+   "venue": "ErwuesseBildung",
+   "lat": 49.607776,
+   "lon": 6.122905,
+   "from": "2026-10-22",
+   "to": "2026-10-22",
+   "hours": [
+    10,
+    12
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "courses",
+   "venueCat": "school",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-TYjTilnPmsrJohKa4pU8",
+   "name": "City Promenade",
+   "venue": "Place Guillaume II - De Knuedler",
+   "lat": 49.610958,
+   "lon": 6.131671,
+   "from": "2026-10-22",
+   "to": "2026-10-22",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-Q1jIp2R5P0woVLNeFKOb",
+   "name": "Sherlock Jr. (15 ans Kino mat Häerz)",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-22",
+   "to": "2026-10-22",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-R350JDBQpgVqrIFcYWQV",
+   "name": "CeCiL's Screenings - I am … among the others ",
+   "venue": "Cercle  Cité",
+   "lat": 49.6113131,
+   "lon": 6.1302011,
+   "from": "2026-10-22",
+   "to": "2026-10-22",
+   "hours": [
+    18,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-J5IwtI2NMMeZMlPjFRP8",
+   "name": "Lola Montès (Max Ophüls)",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-22",
+   "to": "2026-10-22",
+   "hours": [
+    18,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-5pGFIhUqfhzqfXaRFWJP",
+   "name": "Mommy Blue (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-22",
+   "to": "2026-10-22",
+   "hours": [
+    18,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-EmoVfY4DITFsu0n0nSx2",
+   "name": "Theatre Open Session",
+   "venue": "55, avenue de la Liberté",
+   "lat": 49.6022598,
+   "lon": 6.132361400000001,
+   "from": "2026-10-22",
+   "to": "2026-10-22",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-dhRDKglCen5r1J1Uxdf0",
+   "name": "Event",
+   "venue": "Grand Théâtre de la Ville de Luxembourg",
+   "lat": 49.617369,
+   "lon": 6.127164,
+   "from": "2026-10-22",
+   "to": "2026-10-22",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-dance",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-JJVUoRm3VzMsfS66lbzn",
+   "name": "Sein oder Nichtsein",
+   "venue": "TNL Atelier",
+   "lat": 49.606735,
+   "lon": 6.106988,
+   "from": "2026-10-22",
+   "to": "2026-10-22",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-theatre",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-3nx1Msen2FrinyzjA5Mo",
+   "name": "17 (CineEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-22",
+   "to": "2026-10-22",
+   "hours": [
+    20,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-6EG8KcSMTO39yE2uqYvR",
+   "name": "Pascal Karenbo & Les Garagistes",
+   "venue": "Liquid Bar",
+   "lat": 49.60904350000001,
+   "lon": 6.1357594,
+   "from": "2026-10-22",
+   "to": "2026-10-22",
+   "hours": [
+    20,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-K2nuYvMyRmcgJDlwBAaJ",
+   "name": "Blow-Up (Through the Lens)",
+   "venue": "Cinémathèque de la Ville de Luxembourg",
+   "lat": 49.613153,
+   "lon": 6.13087,
+   "from": "2026-10-22",
+   "to": "2026-10-22",
+   "hours": [
+    20,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "cinema",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-ctWZ9GWB8F5xQRE2BHhU",
+   "name": "Comedy Open Mic",
+   "venue": "Updown Bar ",
+   "lat": 49.608285,
+   "lon": 6.1349,
+   "from": "2026-10-22",
+   "to": "2026-10-22",
+   "hours": [
+    21,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-comedy",
+   "venueCat": "bar",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-ODGcvIfpwwJBYa5RhfjZ",
+   "name": "City Promenade",
+   "venue": "Place Guillaume II - De Knuedler",
+   "lat": 49.610958,
+   "lon": 6.131671,
+   "from": "2026-10-23",
+   "to": "2026-10-23",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-iaRtCelLB5fZJfJrNpRC",
+   "name": "Bock Casemates - Guided Tour",
+   "venue": "Casemates du Bock",
+   "lat": 49.611981,
+   "lon": 6.1384523,
+   "from": "2026-10-23",
+   "to": "2026-10-23",
+   "hours": [
+    16,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "nature",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-Jt6hpeMWKsSDomx1yInO",
+   "name": "Mandala Magic: Accessory Design",
+   "venue": "Fit & Fresh Sàrl",
+   "lat": 49.617403499,
+   "lon": 6.119904982,
+   "from": "2026-10-23",
+   "to": "2026-10-23",
+   "hours": [
+    16,
+    18
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-design-fashion",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-OsTDgMBsfCBCHgBdXPZZ",
+   "name": "PippiLotta celebrates",
+   "venue": "Casino Luxembourg - Forum d'art contemporain",
+   "lat": 49.609787,
+   "lon": 6.12714,
+   "from": "2026-10-23",
+   "to": "2026-10-23",
+   "hours": [
+    16,
+    25
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-other",
+   "venueCat": "museum",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-aQL2xbtDgJFygGq66Cmv",
+   "name": "Flood (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-23",
+   "to": "2026-10-23",
+   "hours": [
+    18,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-mNJGo8eFxp4jiY22nCzJ",
+   "name": "Kind Hearts and Coronets (Comedy Classics)",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-23",
+   "to": "2026-10-23",
+   "hours": [
+    18,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-5UMFc5HzufYGAf72Z3Jk",
+   "name": "CinEast Closing Concert - Taqsim Driver & DJ party",
+   "venue": "Rotondes",
+   "lat": 49.601386,
+   "lon": 6.136468,
+   "from": "2026-10-23",
+   "to": "2026-10-23",
+   "hours": [
+    19,
+    24
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-OJm9UJHqucI1g6RLcJBe",
+   "name": "STAND UP WITH NOUR HAJJAR",
+   "venue": "Théâtre Le  10",
+   "lat": 49.6230234,
+   "lon": 6.184419399999999,
+   "from": "2026-10-23",
+   "to": "2026-10-23",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-i30Y0SQX4o4yXlJxNOsk",
+   "name": "Event",
+   "venue": "Grand Théâtre de la Ville de Luxembourg",
+   "lat": 49.617369,
+   "lon": 6.127164,
+   "from": "2026-10-23",
+   "to": "2026-10-23",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-dance",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-08kghXBliCQqazHuK9zh",
+   "name": "We are NOT From Here: Live in Luxembourg - One Time Only",
+   "venue": "Le Croque Bedaine",
+   "lat": 49.62451,
+   "lon": 6.12206,
+   "from": "2026-10-23",
+   "to": "2026-10-23",
+   "hours": [
+    20,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-comedy",
+   "venueCat": "restaurant",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-egKGX1c9OKXx7dQg6Q59",
+   "name": "DÉLIVREZ-NOUS DU MÂLE",
+   "venue": "Centre Culturel Altrimenti",
+   "lat": 49.6077568,
+   "lon": 6.1231002,
+   "from": "2026-10-23",
+   "to": "2026-10-23",
+   "hours": [
+    20,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-theatre",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-bLhNXl1ldnqf59DtseCx",
+   "name": "I Matter (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-23",
+   "to": "2026-10-23",
+   "hours": [
+    20,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-Ovlw6RduziHCmN7K1vWL",
+   "name": "The Killing of a Sacred Deer (Efthimis Filippou)",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-23",
+   "to": "2026-10-23",
+   "hours": [
+    20,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-5wqQIJE74X1fmloOuFbs",
+   "name": "STAND UP WITH NOUR HAJJAR",
+   "venue": "Théâtre Le  10",
+   "lat": 49.6230234,
+   "lon": 6.184419399999999,
+   "from": "2026-10-23",
+   "to": "2026-10-23",
+   "hours": [
+    21,
+    23
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-c2kTM8zcpVoYkzZDQiHJ",
+   "name": "Allez Hëpp Hopp Hopp! (Journée de l'animation luxembourgeois",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    10,
+    12
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-GVYeb074hCJTxeh4lcMO",
+   "name": "Tuffi - Junior Atelier (4-6) ",
+   "venue": "Cercle Cité - Salle 503",
+   "lat": 49.6114687,
+   "lon": 6.1301651,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    10,
+    12
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-literature",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-Uzk1nbhThQ7lVS9H4zjz",
+   "name": "Organ recital",
+   "venue": "Cathédrale Notre-Dame",
+   "lat": 49.6099739,
+   "lon": 6.1288328,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    11,
+    12
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts",
+   "venueCat": "memorial",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-ZWWM94Slwos1Q6kcgWfe",
+   "name": "Event",
+   "venue": "Philharmonie Luxembourg",
+   "lat": 49.618602,
+   "lon": 6.142702,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    11,
+    12
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts-other",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-6ciRh9FM6gFaI8P83J9N",
+   "name": "Event",
+   "venue": "Philharmonie Luxembourg",
+   "lat": 49.618602,
+   "lon": 6.142702,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    11,
+    12
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts-other",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-vUTvqeJ8eh9xH7KRqgWg",
+   "name": "City Promenade",
+   "venue": "Place Guillaume II - De Knuedler",
+   "lat": 49.610958,
+   "lon": 6.131671,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    11,
+    13
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-GlIiH5SfeuzRLDJc4VzK",
+   "name": "Bock Casemates - Guided Tour",
+   "venue": "Casemates du Bock",
+   "lat": 49.611981,
+   "lon": 6.1384523,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    11,
+    13
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "nature",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-Uk0ePMmIfcgusQ09rhVP",
+   "name": "Angelo dans la forêt mysterieuse (Journée de l’animation lux",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    12,
+    14
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-sjvdWWTU76NIKWgLoVFy",
+   "name": "City Promenade",
+   "venue": "Place Guillaume II - De Knuedler",
+   "lat": 49.610958,
+   "lon": 6.131671,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    13,
+    15
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-RH9yKfoc5ft9qEtfkEK0",
+   "name": "L'Animation au Luxembourg (Journée de l’animation luxembourg",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    14,
+    15
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-TxCaRZ5CBIeclnNN3cOA",
+   "name": " TransFormes ",
+   "venue": "Cercle  Cité",
+   "lat": 49.6113131,
+   "lon": 6.1302011,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-3ykMqsypbDknappTTUGk",
+   "name": "City Promenade",
+   "venue": "Place Guillaume II - De Knuedler",
+   "lat": 49.610958,
+   "lon": 6.131671,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-1rAiUC3VfP5wclg3118V",
+   "name": "Dance Theatre Workshop",
+   "venue": "55, avenue de la Liberté",
+   "lat": 49.6022598,
+   "lon": 6.132361400000001,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    14,
+    18
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-ZoYWgSs7sgDVnsRQzHws",
+   "name": "Halloween",
+   "venue": "neimënster - Centre Culturel de Rencontre Abbaye de Neumünst",
+   "lat": 49.610139,
+   "lon": 6.135987,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    14,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-theatre",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-gEotnt8htDvSbJPVpHyD",
+   "name": "Bock Casemates - Guided Tour",
+   "venue": "Casemates du Bock",
+   "lat": 49.611981,
+   "lon": 6.1384523,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "nature",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-S2EnxBztm4UCynjsRi1N",
+   "name": " Guided tours of the \"SHAPES - Beyond Geometry\" exhibition ",
+   "venue": "Cercle  Cité",
+   "lat": 49.6113131,
+   "lon": 6.1302011,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    15,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-NoEU0W6iOKFxsEnNRzta",
+   "name": "Regards de réalisatrices & L'Animation d'auteur/adulte (Jour",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    15,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-0EKmv2aYZ511wvQLvA0o",
+   "name": "Event",
+   "venue": "Philharmonie Luxembourg",
+   "lat": 49.618602,
+   "lon": 6.142702,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    15,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts-other",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-fxyNHTnUtO2DwIK4N0T9",
+   "name": "Le Petit Nicolas : Qu'est-ce qu'on attend pour être heureux ",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    16,
+    18
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-NQ138Oak5St4JlykvsQM",
+   "name": "Outliving Shakespeare (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    16,
+    18
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-kBZaTw2gOwGYIcuEZSSW",
+   "name": "The gloomy past of the fortress",
+   "venue": "Place Guillaume II - De Knuedler",
+   "lat": 49.610958,
+   "lon": 6.131671,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    17,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-A0qLbop8F1e2ylDrkK3A",
+   "name": "TADIWA MAHLUNGE",
+   "venue": "Carlitos Comedy Club",
+   "lat": 49.6014606,
+   "lon": 6.1343878,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    18,
+    19
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-comedy",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-CS8yvZBPNnapYiNcTs7S",
+   "name": "Le Sommet des dieux (Journée de l’animation luxembourgeoise)",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    18,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-BZvqFRPpccrY4eQC3jz7",
+   "name": "Mommy Blue (CinEast 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    18,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-rqrjUPHttYEfwHaCSvad",
+   "name": "   HORS CIRCUITS | Movement Art International Dance Festival",
+   "venue": "TROIS C-L | Maison pour la danse",
+   "lat": 49.598244,
+   "lon": 6.135757,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-dance",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-nIOHF4dulev9CPDqccOg",
+   "name": "Event",
+   "venue": "Grand Théâtre de la Ville de Luxembourg",
+   "lat": 49.617369,
+   "lon": 6.127164,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-dance",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-mfk4iEkSKW3m3GZPJtRp",
+   "name": "Sein oder Nichtsein",
+   "venue": "TNL Atelier",
+   "lat": 49.606735,
+   "lon": 6.106988,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    19,
+    21
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-theatre",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-sGRmRrdkZtf9EL8FWeFE",
+   "name": "Jazz Break Party",
+   "venue": "Vantage - House of Music",
+   "lat": 49.641901,
+   "lon": 6.129943,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    19,
+    24
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "sport-dance",
+   "venueCat": "bar",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-dFcgatea4JfT7FN3ctQp",
+   "name": "Saules Aveugles Femme Endormie (Journée de l’animation luxem",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    20,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-RegqEskwIUZ5VcSv8elM",
+   "name": "Smile At Last (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-24",
+   "to": "2026-10-24",
+   "hours": [
+    20,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-on3lwZ25DieWgLDaHjSw",
+   "name": "Creative Sunday",
+   "venue": "Schluechthaus / Skatepark Hollerich",
+   "lat": 49.6012432,
+   "lon": 6.116325700000001,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    10,
+    14
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-design",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-SndF2k7ijL283vJKWcSl",
+   "name": "Krixkrax & Bill!",
+   "venue": "ErwuesseBildung",
+   "lat": 49.607776,
+   "lon": 6.122905,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    10,
+    12
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-literature",
+   "venueCat": "school",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-0ulqnOKg9OUs8AjVy8Yy",
+   "name": "CONCERT ACTART : JEUX DE MAINS - JEUX DE MOTS",
+   "venue": "Conservatoire de la Ville de Luxembourg",
+   "lat": 49.602292,
+   "lon": 6.10683,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    10,
+    12
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts",
+   "venueCat": "theatre",
+   "views": 10,
+   "free": true
+  },
+  {
+   "id": "echo-tpoMJhQYcxjp4EyQArmA",
+   "name": "Event",
+   "venue": "Philharmonie Luxembourg",
+   "lat": 49.618602,
+   "lon": 6.142702,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    11,
+    12
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts-other",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-Uqbcyv9ppCB0P0d6Nrnm",
+   "name": "Special Workshop by KINETIC/ORCHESTRA",
+   "venue": "TROIS C-L | Maison pour la danse",
+   "lat": 49.598244,
+   "lon": 6.135757,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    11,
+    14
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-6jlWkbsjjdHJxJc3f4wn",
+   "name": "Halloween",
+   "venue": "neimënster - Centre Culturel de Rencontre Abbaye de Neumünst",
+   "lat": 49.610139,
+   "lon": 6.135987,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    11,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-theatre",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-DwwxcMLCbJ2xjLr6BAIb",
+   "name": "Bock Casemates - Guided Tour",
+   "venue": "Casemates du Bock",
+   "lat": 49.611981,
+   "lon": 6.1384523,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    11,
+    13
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "nature",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-ULanzF8IHSeOyJK78eVA",
+   "name": "City Promenade",
+   "venue": "Place Guillaume II - De Knuedler",
+   "lat": 49.610958,
+   "lon": 6.131671,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-WppmOyzcpE0qKYgpAviB",
+   "name": "Bock Casemates - Guided Tour",
+   "venue": "Casemates du Bock",
+   "lat": 49.611981,
+   "lon": 6.1384523,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    14,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "expositions-history",
+   "venueCat": "nature",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-v5aTbd1RmG8l7NkvcmHk",
+   "name": "Les Mésaventures de Joe (Cinema Paradiso meets CinEast)",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    15,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-iOyMxZpLTMQ0q97IRDEl",
+   "name": "Event",
+   "venue": "Philharmonie Luxembourg",
+   "lat": 49.618602,
+   "lon": 6.142702,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    15,
+    16
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts-other",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-O3Px5MrYmDwHdkYQgxiE",
+   "name": "La Magie Karel Zeman (Cinema Paradiso meets CinEast)",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    16,
+    17
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-cLI6cSFrwuqjSN0ycQBD",
+   "name": "Sein oder Nichtsein",
+   "venue": "TNL Atelier",
+   "lat": 49.606735,
+   "lon": 6.106988,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    17,
+    19
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-theatre",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-DGD6SlAAstfxUQXuRgB9",
+   "name": "To Hold A Mountain (CinEast Festival 2026)",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    17,
+    19
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-P42EbTcFDOkzWhloHbX0",
+   "name": "CONCERT DES LAURÉATS AVEC L'OCL",
+   "venue": "Forum Campus Geesseknäppchen",
+   "lat": 49.600555,
+   "lon": 6.113614,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    17,
+    19
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts",
+   "venueCat": "other",
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-7R6CjofSuRo6cX4Y0ebv",
+   "name": "Bertha Guadalupe Perez & Gautier Laurent",
+   "venue": "Liquid Bar",
+   "lat": 49.60904350000001,
+   "lon": 6.1357594,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    17,
+    19
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "concerts",
+   "venueCat": null,
+   "views": 0,
+   "free": true
+  },
+  {
+   "id": "echo-U0uMBEUrz0ZxVa3VcWKC",
+   "name": "La Pianiste (Why We Love Cinema)",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    17,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-88oput5t1A5nT2Vb3TdD",
+   "name": "She & She",
+   "venue": "Centre Culturel Altrimenti",
+   "lat": 49.6077568,
+   "lon": 6.1231002,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    18,
+    20
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "arts-scene-theatre",
+   "venueCat": "cultural-center",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-0n4yDKSqwTBrT9FFrlJX",
+   "name": "Répétition du film ayant remporté le Grand Prix du festival ",
+   "venue": "Cercle Cité - Auditorium Cité",
+   "lat": 49.6116227,
+   "lon": 6.130095,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    19,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": null,
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "echo-J2nZhchjILSFxtVaBhDa",
+   "name": "M*A*S*H (Comedy Classics)",
+   "venue": "Théâtre des Capucins",
+   "lat": 49.612623,
+   "lon": 6.130586,
+   "from": "2026-10-25",
+   "to": "2026-10-25",
+   "hours": [
+    19,
+    22
+   ],
+   "radiusM": 400,
+   "scale": "minor",
+   "auto": true,
+   "cat": "cinema",
+   "venueCat": "theatre",
+   "views": 0,
+   "free": false
+  },
+  {
+   "id": "winterlights-christmas-market-place-d-ar-2026-11-20",
+   "name": "Winterlights - Christmas market Place d'Armes",
+   "venue": "Place d'Armes (Chrestmaart)",
+   "lat": 49.6112,
+   "lon": 6.1295,
+   "from": "2026-11-20",
+   "to": "2027-01-03",
+   "hours": [
+    11,
+    21
+   ],
+   "radiusM": 800,
+   "scale": "major",
+   "source": "https://www.vdl.lu/en/visiting/leisure-and-recreation/festivals-fairs-and-events/winterlights-0"
+  },
+  {
+   "id": "winterlights-christmas-market-place-de-l-2026-11-20",
+   "name": "Winterlights - Christmas market Place de la Constitution",
+   "venue": "Place de la Constitution (Gelle Fra)",
+   "lat": 49.6095,
+   "lon": 6.129,
+   "from": "2026-11-20",
+   "to": "2027-01-03",
+   "hours": [
+    11,
+    21
+   ],
+   "radiusM": 800,
+   "scale": "major",
+   "source": "https://www.vdl.lu/en/visiting/leisure-and-recreation/festivals-fairs-and-events/winterlights-0"
+  },
+  {
+   "id": "winterlights-christmas-market-gare-2026-11-20",
+   "name": "Winterlights - Christmas market Gare",
+   "venue": "Place de Paris",
+   "lat": 49.6034,
+   "lon": 6.1307,
+   "from": "2026-11-20",
+   "to": "2027-01-03",
+   "hours": [
+    11,
+    21
+   ],
+   "radiusM": 600,
+   "scale": "medium",
+   "source": "https://www.vdl.lu/en/visiting/leisure-and-recreation/festivals-fairs-and-events/winterlights-0"
+  },
+  {
+   "id": "octave-pilgrimage-maertchen-2027-04-17",
+   "name": "Octave pilgrimage + Maertchen",
+   "venue": "Cathedrale Notre-Dame + Place Guillaume II",
+   "lat": 49.6098,
+   "lon": 6.1316,
+   "from": "2027-04-17",
+   "to": "2027-05-02",
+   "hours": [
+    7,
+    19
+   ],
+   "radiusM": 600,
+   "scale": "medium",
+   "source": "https://www.luxembourg-city.com/en/what-s-on/event/octave"
+  }
+ ]
+}

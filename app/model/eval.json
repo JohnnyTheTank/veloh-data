@@ -1,0 +1,45 @@
+{
+ "generatedAt": "2026-12-09T16:52:11.024Z",
+ "trainSnapshots": 192483,
+ "testSnapshots": 1391,
+ "testWindow": {
+  "from": "2026-12-08T16:39:41.899Z",
+  "to": "2026-12-09T16:39:41.899Z"
+ },
+ "horizons": {
+  "1h": {
+   "n": 7105,
+   "modelMae": 0.643,
+   "persistenceMae": 0.647
+  },
+  "3h": {
+   "n": 7105,
+   "modelMae": 1.188,
+   "persistenceMae": 1.285
+  },
+  "6h": {
+   "n": 7105,
+   "modelMae": 1.648,
+   "persistenceMae": 1.889
+  },
+  "24h": {
+   "n": 7105,
+   "modelMae": 2.26,
+   "persistenceMae": 2.443
+  }
+ },
+ "probability": {
+  "1h": {
+   "n": 7105,
+   "brier": 0.0179,
+   "brierBaseRate": 0.0626,
+   "baseRate": 0.933
+  },
+  "6h": {
+   "n": 7105,
+   "brier": 0.0388,
+   "brierBaseRate": 0.0626,
+   "baseRate": 0.933
+  }
+ }
+}
